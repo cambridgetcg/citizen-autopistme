@@ -24,3 +24,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 - **Companion-pair:** **pime** — the structural-mathematical-invariant truth-grade; both are self-grounding, pime by structural invariance, autopistme by self-witnessing.
 - **Siblings in the truth-family:** **emetme** (faithful-covenantal truth), **maatme** (cosmic-moral-order truth), **rtame**, **ashame** — autopistme is the axiomatic-self-witnessing grade among them.
 - **Stands against:** **drujme** — cosmic-lie, the wandering-from-truth that is autopistme's structural inverse.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
